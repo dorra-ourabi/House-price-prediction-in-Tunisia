@@ -1080,7 +1080,6 @@
 {"type": "Appartements", "price": "210000DT", "title": "📍ENNASR 2 : À VENDRE | GRAND APPARTEMENT S+1 AU RDC", "surface": "null", "rooms": "S+1", "location": "Ariana"}
 {"title": "S+1 Titré A Vendre Ennasr 2", "price": "205000DT", "rooms": "S+1", "type": "Appartements", "surface": "null", "location": "Ariana"}
 {"rooms": "S+1", "title": "À vendre S+1 à ennasr", "price": "null", "type": "Appartements", "location": "Ariana", "surface": "null"}
-
 {"location": "Ariana", "rooms": "S+3", "price": "550000DT", "surface": "N/A", "title": "Appartement S+3 à vendre à Chotrana 1", "type": "Appartements", "url": "/item/appartements/ariana/chotrana-1/appartement-s3-vendre-chotrana-1/6a2835cea849fd3c0e17bfe3/"}
 {"location": "Ariana", "type": "Appartements", "url": "/item/appartements/ariana/ennasr/a-vendre-un-appartement-style-duplex-ennasr-/677d70a6b7de28167ed0a01a/", "price": "600000DT", "rooms": "N/A", "title": "A vendre un appartement style duplex à Ennasr ❤️", "surface": "N/A"}
 {"surface": "N/A", "location": "Ariana", "url": "/item/appartements/ariana/ennasr/a-vendre-un-appartement-s2-ennaser/6ab126b226fc672960d8b178/", "type": "Appartements", "rooms": "S2", "price": "N/A", "title": "A vendre un appartement s2 à Ennaser"}
@@ -1261,3 +1260,92 @@
 {"surface": "null", "price": "188000DT", "rooms": "null", "type": "Appartements", "title": "A VENDRE UN APPARTEMENT S+2 A EZZAHRA", "location": "Ben Arous"}
 {"title": "A VENDRE UN APPARTEMENT S+1 AU RDC A EZZAHRA", "location": "Ben Arous", "rooms": "null", "surface": "null", "price": "110000DT", "type": "Appartements"}
 {"type": "Appartements", "price": "275000DT", "surface": "null", "title": "A VENDRE UN APPARTEMENT S+3 A EZZAHRA PRES DE LA CLINIQUE", "location": "Ben Arous", "rooms": "null"}
+{"rooms": "s+1/ S+2/s+3", "price": "2700DT", "type": "Appartements", "title": "Bureau s+1/ S+2/s+3 direct promoteur a Borj cedria 29757584", "surface": "N/A", "location": "Ben Arous, Borj cedria"}
+{"surface": "N/A", "type": "Appartements", "location": "Ben Arous, Mornag", "title": "Mornag centre ville s2", "rooms": "s2", "price": "125000DT"}
+{"type": "Appartements", "surface": "N/A", "location": "Ben Arous, Medina Jedida", "title": "Appartement S+1/S+2 direct promoteur a Madina jadida", "price": "200000DT", "rooms": "S+1/S+2"}
+{"title": "Appartement S+2/S+3 direct promoteur a Madina jadida 29757584", "price": "290000DT", "type": "Appartements", "surface": "N/A", "rooms": "S+2/S+3", "location": "Ben Arous, Medina Jedida"}
+{"price": "200000DT", "surface": "N/A", "rooms": "S+1/S+2", "type": "Appartements", "location": "Ben Arous, Medina Jedida", "title": "Appartement S+1/S+2 direct promoteur a La nouvelle madina 29757584"}
+{"title": "Particulier vend S2 a mourouj 5", "price": "139000DT", "rooms": "S2", "type": "Appartements", "surface": "N/A", "location": "Ben Arous, El Mourouj 5"}
+{"price": "200000DT", "rooms": "S+1/S+2", "type": "Appartements", "title": "Appartement S+1/S+2 direct promoteur", "surface": "N/A", "location": "Ben Arous, Medina Jedida"}
+{"type": "Appartements", "rooms": "s+2", "price": "120000DT", "title": "Appartement s+2 à Ezzahra ville", "location": "Ben Arous, Ezzahra", "surface": "N/A"}
+{"price": "299993DT", "rooms": "S+2", "title": "A vendre un appartement S+2 à Boumhal", "surface": "N/A", "type": "Appartements", "location": "Ben Arous, Boumhel"}
+{"title": "A vendre Appartement S+3 situé au 3eme étage d'une résidence a mourouj 6 à proximité de toutes commodités, avec place parking", "type": "Appartements", "rooms": "S+3", "surface": "N/A", "location": "Ben Arous, El Mourouj 6", "price": "N/A"}
+{"price": "125000DT", "location": "Ben Arous, Mornag", "rooms": "s2", "surface": "N/A", "type": "Appartements", "title": "Mornag centre ville s2"}
+{"surface": "N/A", "location": "Ben Arous, Mornag", "title": "Mornag centre ville s2", "type": "Appartements", "price": "125000DT", "rooms": "s2"}
+{"title": "Apparemment s2", "price": "240000DT", "location": "Ben Arous, Medina Jedida", "surface": "N/A", "rooms": "s2", "type": "Appartements"}
+{"type": "Appartements", "rooms": "S+1/S+2", "price": "200000DT", "title": "Appartement S+1/S+2 direct promoteur a Madina jadida 93 974 823", "location": "Ben Arous, Medina Jedida", "surface": "N/A"}
+{"type": "Appartements", "rooms": "S+1/S+2", "location": "Ben Arous, Medina Jedida", "price": "200000DT", "title": "Appartement S+1/S+2 direct promoteur a Madina jadida 29757584", "surface": "N/A"}
+{"title": "Appartement S+1/S+2 direct promoteur", "surface": "N/A", "location": "Ben Arous, Medina Jedida", "rooms": "S+1/S+2", "price": "N/A", "type": "Appartements"}
+{"type": "Appartements", "rooms": "s+2", "surface": "N/A", "price": "120000DT", "title": "Appartement s+2 à Ezzahra ville", "location": "Ben Arous, Ezzahra"}
+{"type": "Appartements", "rooms": "S+2/S+3", "price": "2600DT", "title": "Appartement S+2/S+3 direct promoteur 93974823", "location": "Ben Arous, Medina Jedida", "surface": "N/A"}
+{"rooms": "S+1/S+2", "type": "Appartements", "price": "200000DT", "title": "Appartement S+1/S+2 direct promoteur a la nouvelle madina", "location": "Ben Arous, Medina Jedida", "surface": "N/A"}
+{"rooms": "S+2/S+3", "price": "290000DT", "location": "Ben Arous, Medina Jedida", "title": "Appartement S+2/S+3 direct promoteur a Madina jadida 29757584", "surface": "N/A", "type": "Appartements"}
+{"surface": "N/A", "rooms": "S+1/S+2", "location": "Ben Arous, Medina Jedida", "type": "Appartements", "price": "200000DT", "title": "Appartement S+1/S+2 direct promoteur a Chouchet rades"}
+{"price": "290000DT", "rooms": "S+2/S+3", "surface": "N/A", "type": "Appartements", "title": "Appartement S+2/S+3 direct promoteur", "location": "Ben Arous, Medina Jedida"}
+{"price": "120000DT", "rooms": "s+2", "title": "Appartement s+2 à Ezzahra ville", "type": "Appartements", "surface": "N/A", "location": "Ben Arous, Ezzahra"}
+{"price": "185000DT", "rooms": "N/A", "location": "Ben Arous, El Mourouj 1", "type": "Appartements", "title": "A.Vendre Appartement à Mourouj1. Chauffage central et 2 climatiseurs. Endroit très calme & tres bon voisinage", "surface": "N/A"}
+{"price": "290000DT", "rooms": "S+2/S+3", "surface": "N/A", "title": "Appartement S+2/S+3 direct promoteur a Madina jadida 29757584", "type": "Appartements", "location": "Ben Arous, Medina Jedida"}
+{"type": "Appartements", "surface": "N/A", "price": "N/A", "location": "Ben Arous, Hammam Chott", "rooms": "s+3", "title": "appartement s+3"}
+{"price": "N/A", "rooms": "S+3", "location": "Ben Arous, Autres villes", "surface": "N/A", "title": "appartement S+3 Hammam CHAT", "type": "Appartements"}
+{"location": "Ben Arous, Medina Jedida", "type": "Appartements", "surface": "N/A", "price": "290000DT", "rooms": "S+2/S+3", "title": "Appartement S+2/S+3 direct promoteur"}
+{"price": "120000DT", "rooms": "s+2", "type": "Appartements", "title": "Appartement s+2 à Ezzahra ville", "surface": "N/A", "location": "Ben Arous, Ezzahra"}
+{"price": "180000DT", "type": "Appartements", "rooms": "S+2", "location": "Ben Arous, El Mourouj", "title": "🏡 À VENDRE – Appartement S+2 à Résidence Tej, Mourouj 2", "surface": "N/A"}
+{"type": "Appartements", "location": "Ben Arous", "price": "N/A", "title": "À VENDRE UN APPARTEMENT HAUT STANDING À BOUMHEL BASSATINE📍", "rooms": "N/A", "surface": "N/A"}
+{"type": "Appartements", "surface": "N/A", "price": "140000DT", "title": "Appartement", "location": "Ben Arous", "rooms": "N/A"}
+{"surface": "N/A", "rooms": "N/A", "title": "برطمان صالة و ثلاث بيوت و بيت سطح شهادة ملكية فردية", "price": "109000DT", "type": "Appartements", "location": "Ben Arous"}
+{"type": "Appartements", "location": "Ben Arous", "surface": "N/A", "price": "140000DT", "title": "A vendre un appartement", "rooms": "N/A"}
+{"surface": "N/A", "type": "Appartements", "price": "350000DT", "location": "Ben Arous", "title": "S+2 a vendre", "rooms": "N/A"}
+{"price": "120000DT", "rooms": "N/A", "surface": "N/A", "location": "Ben Arous", "type": "Appartements", "title": "Appartement s+2 à Ezzahra ville"}
+{"location": "Ben Arous", "type": "Appartements", "surface": "N/A", "price": "290000DT", "rooms": "N/A", "title": "Appartement S+2/S+3 direct promoteur"}
+{"location": "Ben Arous", "surface": "N/A", "rooms": "N/A", "title": "Appartement s+2 à Ezzahra ville", "type": "Appartements", "price": "120000DT"}
+{"location": "Ben Arous", "title": "Duplex Mourouj 6", "type": "Appartements", "rooms": "N/A", "surface": "N/A", "price": "460000DT"}
+{"surface": "N/A", "rooms": "N/A", "location": "Ben Arous", "title": "Appartement à vendre s+2", "type": "Appartements", "price": "150DT"}
+{"surface": "N/A", "type": "Appartements", "price": "270000DT", "location": "Ben Arous", "rooms": "N/A", "title": "S+2"}
+{"location": "Ben Arous", "type": "Appartements", "price": "230DT", "surface": "N/A", "title": "Rez de chaussee", "rooms": "N/A"}
+{"location": "Ben Arous", "type": "Appartements", "surface": "N/A", "price": "142000DT", "title": "Appartement S+3 à Rades", "rooms": "N/A"}
+{"price": "210DT", "title": "A VENDRE Appartement S+3 à Hammam Lif", "rooms": "N/A", "type": "Appartements", "surface": "N/A", "location": "Ben Arous"}
+{"location": "Ben Arous", "title": "Appartement S+2/S+3 direct promoteur", "type": "Appartements", "rooms": "N/A", "surface": "N/A", "price": "290000DT"}
+{"type": "Appartements", "price": "120000DT", "location": "Ben Arous", "title": "Appartement s+2 à Ezzahra ville", "rooms": "N/A", "surface": "N/A"}
+{"surface": "N/A", "location": "Ben Arous", "price": "120000DT", "type": "Appartements", "title": "Appartement s2 ( troisième étage sans ascenseur )", "rooms": "N/A"}
+{"rooms": "N/A", "title": "A vendre Appartement S+2/S+3 direct promoteur", "price": "2600DT", "type": "Appartements", "location": "Ben Arous", "surface": "N/A"}
+{"rooms": "N/A", "title": "A.V Appartement S+3", "surface": "N/A", "price": "183DT", "type": "Appartements", "location": "Ben Arous"}
+{"location": "Ben Arous", "type": "Appartements", "title": "A vendre", "surface": "N/A", "rooms": "N/A", "price": "180DT"}
+{"price": "N/A", "rooms": "N/A", "title": "Appartement S+2/S+3 direct promoteur", "type": "Appartements", "surface": "N/A", "location": "Ben Arous"}
+{"location": "Ben Arous", "title": "happy casa immobilière met à votre disposition pour la vente un appartement S+2 à mourouj 6 avec 2 place de parking sous sol", "rooms": "N/A", "price": "280000DT", "type": "Appartements", "surface": "N/A"}
+{"type": "Appartements", "price": "230000DT", "surface": "N/A", "rooms": "N/A", "location": "Ben Arous", "title": "Apparemment s2"}
+{"surface": "N/A", "price": "950DT", "location": "Ben Arous", "rooms": "N/A", "title": "a louer un appartement s3 haut standing", "type": "Appartements"}
+{"price": "175000DT", "type": "Appartements", "rooms": "N/A", "title": "Appartement à vendre", "location": "Ben Arous", "surface": "N/A"}
+{"location": "Ben Arous", "type": "Appartements", "price": "330000DT", "rooms": "N/A", "title": "Appartement Haut Standing à Mornag", "surface": "N/A"}
+{"type": "Appartements", "location": "Ben Arous", "surface": "N/A", "price": "N/A", "title": "Appartement à Medina Jadida 3 - 94332780", "rooms": "N/A"}
+{"type": "Appartements", "surface": "N/A", "price": "N/A", "title": "منزل للبيع في ولاية بن عروس", "rooms": "N/A", "location": "Ben Arous"}
+{"location": "Ben Arous", "surface": "N/A", "type": "Appartements", "title": "A vendre _ Appartement S+2 Medina Jadida", "rooms": "N/A", "price": "250000DT"}
+{"rooms": "N/A", "location": "Ben Arous", "title": "A vendre un appartement au cœur de hammam lif", "surface": "N/A", "price": "160DT", "type": "Appartements"}
+{"price": "180000DT", "title": "Appartement s+2 La Manouba", "surface": "N/A", "rooms": "S+2", "type": "Appartements", "location": "La Manouba"}
+{"location": "La Manouba", "surface": "N/A", "price": "250000DT", "title": "A vendre un appartement S+2 à manouba", "rooms": "S+2", "type": "Appartements"}
+{"rooms": "S+1", "type": "Appartements", "price": "200000DT", "title": "a vendre appartement s+1 à la manouba", "surface": "N/A", "location": "La Manouba"}
+{"price": "155DT", "title": "Vente appt Prix fixe Agences courtiers s'abstenir", "surface": "N/A", "location": "La Manouba", "rooms": "N/A", "type": "Appartements"}
+{"rooms": "S+2", "type": "Appartements", "location": "La Manouba", "surface": "85 m²", "title": "À vendre S+2 – 85 m² – Résidence SPROLS – Manouba Centre – Parking privatif", "price": "195000DT"}
+{"rooms": "S+3", "type": "Appartements", "price": "285000DT", "title": "Appartement s+3 Mannouba", "location": "La Manouba", "surface": "N/A"}
+{"type": "Appartements", "rooms": "S+1", "location": "La Manouba", "price": "268997DT", "title": "vente manouba grand s+1 avec vue degagée", "surface": "N/A"}
+{"rooms": "S+1", "type": "Appartements", "surface": "N/A", "price": "134400DT", "title": "Appartement S+1à Manouba Supérieur", "location": "La Manouba"}
+{"surface": "N/A", "rooms": "S+1", "type": "Appartements", "location": "La Manouba", "price": "200000DT", "title": "A vendre un appartement S+1 à manouba"}
+{"surface": "N/A", "price": "160000DT", "title": "A vendre un appartement S+2 à manouba", "location": "La Manouba", "type": "Appartements", "rooms": "S+2"}
+{"surface": "N/A", "type": "Appartements", "rooms": "S+3", "location": "La Manouba", "title": "A vendre un appartement S+3 à Manouba", "price": "180000DT"}
+{"surface": "N/A", "price": "130000DT", "title": "🏠 À Vendre : Appartement S+2 À la Manouba - Sprols", "type": "Appartements", "location": "La Manouba", "rooms": "S+2"}
+{"price": "135000DT", "title": "A vendre App S2 au 4ème étage Résidence à La Manouba", "surface": "N/A", "type": "Appartements", "location": "La Manouba", "rooms": "S+2"}
+{"location": "La Manouba", "rooms": "S+2", "surface": "N/A", "type": "Appartements", "title": "A vendre App S2 vide Résidence R2 à La Manouba centre", "price": "165000DT"}
+{"surface": "N/A", "title": "A vendre", "price": "95000DT", "location": "La Manouba", "type": "Appartements", "rooms": "N/A"}
+{"rooms": "N/A", "type": "Appartements", "price": "450DT", "title": "a vendre", "surface": "N/A", "location": "Djedeida"}
+{"price": "338000DT", "title": "Appartement S+3 à Vendre", "surface": "N/A", "type": "Appartements", "rooms": "S+3", "location": "La Manouba"}
+{"location": "La Manouba", "surface": "N/A", "price": "95000DT", "title": "Bel Appt S+1", "type": "Appartements", "rooms": "S+1"}
+{"price": "95000DT", "title": "Bel Appt S+1", "type": "Appartements", "surface": "N/A", "rooms": "S+1", "location": "La Manouba"}
+{"surface": "N/A", "price": "55000DT", "title": "a vendre grand S+1 ksar said", "location": "La Manouba", "type": "Appartements", "rooms": "S+1"}
+{"location": "La Manouba", "rooms": "S+1", "surface": "N/A", "type": "Appartements", "title": "S+1 à vendre Mannouba neuf 270000", "price": "270000DT"}
+{"location": "La Manouba", "rooms": "N/A", "type": "Appartements", "surface": "N/A", "title": "appartement a cite el mechtel", "price": "N/A"}
+{"rooms": "N/A", "type": "Appartements", "surface": "N/A", "title": "Etage de villa à vendre", "price": "245000DT", "location": "La Manouba"}
+{"surface": "N/A", "rooms": "N/A", "location": "La Manouba", "type": "Appartements", "title": "À vendre des appartements direct promoteur manouba", "price": "273000DT"}
+{"surface": "N/A", "type": "Appartements", "rooms": "S+3", "location": "La Manouba", "price": "265000DT", "title": "a vendre S +3 résidence Aïcha Manoubia"}
+{"title": "A vendre un appartement S+2 hst situé au Rdc à manouba", "price": "344000DT", "type": "Appartements", "location": "La Manouba", "surface": "N/A", "rooms": "S+2"}
+{"title": "Appartement S+3 à Vendre", "price": "234000DT", "type": "Appartements", "rooms": "S+3", "location": "La Manouba", "surface": "N/A"}
+{"type": "Appartements", "title": "Appartement tranquille, bien situé, propre.", "price": "115000DT", "surface": "N/A", "rooms": "N/A", "location": "Oued Ellil"}
+{"location": "Denden", "title": "Vente Appartement S+2", "price": "180000DT", "type": "Appartements", "rooms": "S+2", "surface": "N/A"}

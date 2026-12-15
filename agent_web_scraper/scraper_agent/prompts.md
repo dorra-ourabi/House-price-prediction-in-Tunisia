@@ -34,3 +34,21 @@ Fetch ONLY this URL using your Scrapling MCP tool with main_content_only=True an
 https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?Type+de+transaction=%C3%80+Vendre&page=1
 Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms (keep raw text as-is—no cleaning or normalization).
 Immediately call `save_raw_listings` with the extracted list, then reply in one sentence with the saved count and file path.
+
+Fetch this URL using browser_fetch_once (or make_request) and extract the page content as Markdown: https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?Type+de+transaction=%C3%80+Vendre&page=4
+
+Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms(keep raw text as-is—no cleaning or normalization). Call ONLY save_raw_listings with the extracted list (do not call any other tool or skill), then reply with the saved count and file path returned by save_raw_listings.
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?Type+de+transaction=%C3%80+Vendre&page=1
+
+Fetch this URL using browser_fetch_once (or make_request) and extract the page content as Markdown:
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?Type+de+transaction=%C3%80+Vendre&page=1
+Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms(keep raw text as-is—no cleaning or normalization). Call ONLY save_raw_listings with the extracted list (do not call any other tool or skill), then reply with the saved count and file path returned by save_raw_listings.
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?Type+de+transaction=%C3%80+Vendre&page=1
+
+Fetch this URL using browser_fetch_once (or make_request) and extract the page content as Markdown:
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?Type+de+transaction=%C3%80+Vendre&page=1
+Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms(keep raw text as-is—no cleaning or normalization). Call ONLY save_raw_listings with the extracted list (do not call any other tool or skill), then reply with the saved count and file path returned by save_raw_listings.
