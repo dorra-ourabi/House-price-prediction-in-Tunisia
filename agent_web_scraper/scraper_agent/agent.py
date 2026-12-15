@@ -27,7 +27,7 @@ scrapling_mcp = McpToolset(
 )
 
 root_agent = Agent(
-    model='gemini-3.5-flash-lite',
+    model='gemini-3.1-flash-lite',
     name='root_agent',
     description='A helpful assistant for user questions.',
     instruction=(
