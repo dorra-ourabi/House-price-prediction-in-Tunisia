@@ -1,0 +1,177 @@
+{
+  "generated_at_utc": "2026-12-15T17:17:04.617652+00:00",
+  "boundary_file": null,
+  "boundary_source": "OpenStreetMap/Overpass; tags {'place': ['neighbourhood', 'suburb', 'quarter'], 'boundary': 'administrative'}; gouvernorats ('Gouvernorat de Tunis, Tunisia', \"Gouvernorat de l'Ariana, Tunisia\", 'Gouvernorat de Ben Arous, Tunisia', 'Gouvernorat de la Manouba, Tunisia')",
+  "official_reference_file": null,
+  "official_reference_source": null,
+  "osm_attribution": "© OpenStreetMap contributors, ODbL",
+  "neighborhoods_expected": 50,
+  "neighborhoods_processed": 25,
+  "original_neighborhoods_processed": 19,
+  "additional_osm_neighborhoods": [
+    "Cité Chaker",
+    "Cité El Yosr",
+    "Municipalité de Radès",
+    "Mégrine Riadh",
+    "Residene Nour",
+    "Sidi Rezig"
+  ],
+  "neighborhoods_missing_boundaries": [
+    "Bab Jedid",
+    "Belvédère",
+    "Cité Ibn Khaldoun",
+    "Cité Jardins",
+    "Cité Olympique",
+    "Djebel Jelloud",
+    "Ettahrir",
+    "Halfaouine",
+    "Hraïria",
+    "Jardins de Carthage",
+    "La Marsa",
+    "Lac 1",
+    "Lac 2",
+    "Lafayette",
+    "Le Bardo",
+    "Le Passage",
+    "Les Berges du Lac",
+    "Medina",
+    "Menzah 1",
+    "Menzah 5",
+    "Menzah 6",
+    "Menzah 9",
+    "Montfleury",
+    "Montplaisir",
+    "Mutuelleville",
+    "Notre Dame",
+    "Sidi Daoud",
+    "Sijoumi"
+  ],
+  "original_neighborhoods_skipped_overlaps": [
+    "Carthage",
+    "Le Kram",
+    "Sidi Bou Said"
+  ],
+  "additional_osm_neighborhoods_skipped_overlaps": [
+    "Les Jardins de Carthage"
+  ],
+  "neighborhoods_skipped_overlaps": [
+    "Carthage",
+    "Le Kram",
+    "Les Jardins de Carthage",
+    "Sidi Bou Said"
+  ],
+  "overlapping_zone_pairs": [
+    {
+      "zone_a": "Le Kram",
+      "zone_b": "Les Jardins de Carthage"
+    },
+    {
+      "zone_a": "Carthage",
+      "zone_b": "Sidi Bou Said"
+    }
+  ],
+  "feature_records_downloaded": 38277,
+  "feature_records_assigned": 2658,
+  "feature_records_outside_neighborhoods": 35619,
+  "duplicate_osm_features_removed": 0,
+  "missing_count_values": 0,
+  "beach_distances_missing": 0,
+  "iqr_outliers": [
+    {
+      "zone": "El Manar",
+      "metric": "nb_cliniques",
+      "value": 7
+    },
+    {
+      "zone": "Bab El Bhar",
+      "metric": "nb_banques",
+      "value": 17
+    },
+    {
+      "zone": "Bab El Bhar",
+      "metric": "nb_restaurants",
+      "value": 10
+    },
+    {
+      "zone": "El Menzah",
+      "metric": "nb_restaurants",
+      "value": 8
+    },
+    {
+      "zone": "Sidi Hassine",
+      "metric": "nb_restaurants",
+      "value": 8
+    },
+    {
+      "zone": "La Goulette",
+      "metric": "nb_restaurants",
+      "value": 23
+    },
+    {
+      "zone": "El Manar",
+      "metric": "nb_restaurants",
+      "value": 8
+    },
+    {
+      "zone": "La Goulette",
+      "metric": "nb_cafes",
+      "value": 19
+    },
+    {
+      "zone": "El Manar",
+      "metric": "nb_cafes",
+      "value": 20
+    },
+    {
+      "zone": "Gammarth",
+      "metric": "nb_cafes",
+      "value": 17
+    },
+    {
+      "zone": "El Menzah",
+      "metric": "nb_batiments_residentiels",
+      "value": 144
+    },
+    {
+      "zone": "Sidi Hassine",
+      "metric": "nb_batiments_residentiels",
+      "value": 1113
+    },
+    {
+      "zone": "Gammarth",
+      "metric": "nb_batiments_residentiels",
+      "value": 531
+    },
+    {
+      "zone": "Cité El Yosr",
+      "metric": "nb_batiments_residentiels",
+      "value": 203
+    },
+    {
+      "zone": "El Menzah",
+      "metric": "nb_villas",
+      "value": 70
+    },
+    {
+      "zone": "Sidi Hassine",
+      "metric": "nb_villas",
+      "value": 364
+    },
+    {
+      "zone": "El Manar",
+      "metric": "nb_villas",
+      "value": 30
+    },
+    {
+      "zone": "Gammarth",
+      "metric": "nb_villas",
+      "value": 443
+    },
+    {
+      "zone": "Cité El Yosr",
+      "metric": "nb_villas",
+      "value": 203
+    }
+  ],
+  "official_comparison": "not provided; comparison not performed"
+}
