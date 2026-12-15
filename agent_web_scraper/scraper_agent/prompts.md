@@ -52,3 +52,17 @@ Fetch this URL using browser_fetch_once (or make_request) and extract the page c
 
 https://www.tayara.tn/listing/c/immobilier/appartements/l/la-manouba/?Type+de+transaction=%C3%80+Vendre&page=1
 Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms(keep raw text as-is—no cleaning or normalization). Call ONLY save_raw_listings with the extracted list (do not call any other tool or skill), then reply with the saved count and file path returned by save_raw_listings.
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?Type+de+transaction=%C3%80+Vendre&page=6
+
+Fetch this URL using browser_fetch_once (or make_request) and extract the page content as Markdown:
+https://www.tayara.tn/listing/c/immobilier/appartements/l/ben-arous/?Type+de+transaction=%C3%80+Vendre&page=6
+
+Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms(keep raw text as-is—no cleaning or normalization). Call ONLY save_raw_listings with the extracted list (do not call any other tool or skill), then reply with the saved count and file path returned by save_raw_listings.
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?Type+de+transaction=%C3%80+Vendre&page=1
+
+Fetch this URL using browser_fetch_once (or make_request) and extract the page content as Markdown:
+https://www.tayara.tn/listing/c/immobilier/appartements/l/tunis/?Type+de+transaction=%C3%80+Vendre&page=1
+
+Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms(keep raw text as-is—no cleaning or normalization). Call ONLY save_raw_listings with the extracted list (do not call any other tool or skill), then reply with the saved count and file path returned by save_raw_listings.
