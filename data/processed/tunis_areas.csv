@@ -1,0 +1,72 @@
+"""Ce jeu de données contient des annonces immobilières tunisiennes (issues de plusieurs portails comme Tecnocasa,
+ Mubawab, Holprop, Expat.com, etc.) couvrant plusieurs secteurs : Grand Tunis (Tunis, La Marsa, Gammarth, 
+ Jardins de Carthage, Ain Zaghouan, La Soukra, Ennasr, Ariana, Cité El Ghazala, Raoued, Le Bardo, Lafayette,
+  El Mourouj, Radès, Ezzahra, Bou Mhel, Mornag, Medina Jedida…), La Manouba (Manouba, 
+  Denden, Oued Ellil, Djedeida)"""
+"""exemple de clustering:
+• Zones plus accessibles : autour de 2 360 – 2 410 DT/m² dans des secteurs comme
+ La Nouvelle Médina ou El Mourouj 6, et environ 2 700 DT/m² à La Manouba.
+• Zones intermédiaires / dynamiques : environ 3 300 – 4 000 DT/m² pour le neuf 
+dans des quartiers comme L'Aouina, Riadh Andalous, Boumhel, El Ghazela, 
+La Soukra, Ennasr 2 ou Chotrana 1.
+• Zones haut standing / littorales : autour de 4 600 – 5 690 DT/m² pour 
+le neuf à Aïn Zaghouan Nord et aux Jardins de Carthage, et souvent de 
+4 800 à 6 200+ DT/m² (voire davantage près de la corniche) à La Marsa."""
+ville_quartier,gouvernorat,secteur_groupe,prix_min_m2,prix_max_m2,prix_moyen_m2,positionnement_standing,latitude,longitude
+Carthage,Tunis,Carthage (incl. Jardins de Carthage),4500,5800,5150,Haut standing / Très prisé,36.8611,10.3317
+Jardins de Carthage,Tunis,Carthage (incl. Jardins de Carthage),4500,5800,5150,Haut standing / Très prisé,,
+La Marsa,Tunis,La Marsa (Gammarth / Sidi Bou Saïd),3500,6000,4750,Haut standing / Littoral,36.8764,10.3253
+Gammarth,Tunis,La Marsa (Gammarth / Sidi Bou Saïd),3500,6000,4750,Haut standing / Littoral,,
+Sidi Bou Saïd,Tunis,La Marsa (Gammarth / Sidi Bou Saïd),3500,6000,4750,Haut standing / Littoral,,
+Les Berges du Lac 1,Tunis,Les Berges du Lac 1 & 2,4200,5500,4850,Haut standing / Affaires,,
+Les Berges du Lac 2,Tunis,Les Berges du Lac 1 & 2,4200,5500,4850,Haut standing / Affaires,,
+El Menzah,Tunis,El Menzah (Mutuelleville / El Manar),2700,4500,3600,Résidentiel établi / Prisé,,
+Mutuelleville,Tunis,El Menzah (Mutuelleville / El Manar),2700,4500,3600,Résidentiel établi / Prisé,,
+El Manar,Tunis,El Menzah (Mutuelleville / El Manar),2700,4500,3600,Résidentiel établi / Prisé,36.8371,10.1478
+Aïn Zaghouan,Tunis,Aïn Zaghouan / L'Aouina,2800,4600,3700,Moyen à haut standing / Neuf,,
+L'Aouina,Tunis,Aïn Zaghouan / L'Aouina,2800,4600,3700,Moyen à haut standing / Neuf,,
+La Goulette,Tunis,La Goulette / Le Kram,2800,3600,3200,Intermédiaire / Littoral,,
+Le Kram,Tunis,La Goulette / Le Kram,2800,3600,3200,Intermédiaire / Littoral,,
+Tunis Centre,Tunis,Tunis Centre / Médina / Lafayette,1800,3800,2800,Variable (ancien vs rénové),36.8189,10.1658
+Médina,Tunis,Tunis Centre / Médina / Lafayette,1800,3800,2800,Variable (ancien vs rénové),,
+Lafayette,Tunis,Tunis Centre / Médina / Lafayette,1800,3800,2800,Variable (ancien vs rénové),,
+Le Bardo,Tunis,Le Bardo,2200,3000,2600,Accessible / Résidentiel,36.8092,10.1406
+Sidi Hassine,Tunis,Sidi Hassine / Séjoumi / El Hraïria,1400,2000,1700,Entrée de gamme,,
+Séjoumi,Tunis,Sidi Hassine / Séjoumi / El Hraïria,1400,2000,1700,Entrée de gamme,,
+El Hraïria,Tunis,Sidi Hassine / Séjoumi / El Hraïria,1400,2000,1700,Entrée de gamme,,
+Ennasr 1,Ariana,Ennasr 1 & 2 / Jardins d'El Menzah,3300,4200,3750,Moyen-haut standing / Prisé,,
+Ennasr 2,Ariana,Ennasr 1 & 2 / Jardins d'El Menzah,3300,4200,3750,Moyen-haut standing / Prisé,,
+Jardins d'El Menzah,Ariana,Ennasr 1 & 2 / Jardins d'El Menzah,3300,4200,3750,Moyen-haut standing / Prisé,,
+La Soukra,Ariana,La Soukra (Chotrana),3200,4000,3600,Résidentiel dynamique,36.8833,10.2500
+Chotrana,Ariana,La Soukra (Chotrana),3200,4000,3600,Résidentiel dynamique,,
+Raoued,Ariana,Raoued (El Ghazela / Riadh Andalous),3000,3800,3400,Intermédiaire / Neuf,,
+El Ghazela,Ariana,Raoued (El Ghazela / Riadh Andalous),3000,3800,3400,Intermédiaire / Neuf,,
+Riadh Andalous,Ariana,Raoued (El Ghazela / Riadh Andalous),3000,3800,3400,Intermédiaire / Neuf,,
+Ariana Ville,Ariana,Ariana Ville,2500,3300,2900,Intermédiaire / Central,,
+Ettadhamen,Ariana,Ettadhamen / Mnihla,1500,2200,1850,Accessible / Populaire,,
+Mnihla,Ariana,Ettadhamen / Mnihla,1500,2200,1850,Accessible / Populaire,,
+Boumhel El Bassatine,Ben Arous,Boumhel El Bassatine / Ezzahra,2500,3600,3050,Résidentiel / Banlieue sud,,
+Ezzahra,Ben Arous,Boumhel El Bassatine / Ezzahra,2500,3600,3050,Résidentiel / Banlieue sud,36.7488,10.2979
+Mégrine,Ben Arous,Mégrine / Saint-Germain,2400,3200,2800,Intermédiaire / Proche Tunis,,
+Saint-Germain,Ben Arous,Mégrine / Saint-Germain,2400,3200,2800,Intermédiaire / Proche Tunis,,
+Radès,Ben Arous,Radès / Hammam Lif / Hammam Chott,2000,2800,2400,Accessible à intermédiaire,,
+Hammam Lif,Ben Arous,Radès / Hammam Lif / Hammam Chott,2000,2800,2400,Accessible à intermédiaire,36.7308,10.3275
+Hammam Chott,Ben Arous,Radès / Hammam Lif / Hammam Chott,2000,2800,2400,Accessible à intermédiaire,,
+Ben Arous Ville,Ben Arous,Ben Arous Ville / Nouvelle Médina,2200,2800,2500,Accessible,36.7435,10.2320
+Nouvelle Médina,Ben Arous,Ben Arous Ville / Nouvelle Médina,2200,2800,2500,Accessible,,
+El Mourouj 1,Ben Arous,El Mourouj (1 à 6),1900,2600,2250,Accessible / Forte demande,36.7134,10.2096
+El Mourouj 2,Ben Arous,El Mourouj (1 à 6),1900,2600,2250,Accessible / Forte demande,,
+El Mourouj 3,Ben Arous,El Mourouj (1 à 6),1900,2600,2250,Accessible / Forte demande,,
+El Mourouj 4,Ben Arous,El Mourouj (1 à 6),1900,2600,2250,Accessible / Forte demande,,
+El Mourouj 5,Ben Arous,El Mourouj (1 à 6),1900,2600,2250,Accessible / Forte demande,,
+El Mourouj 6,Ben Arous,El Mourouj (1 à 6),1900,2600,2250,Accessible / Forte demande,,
+Fouchana,Ben Arous,Fouchana / Mohamedia / Mornag,1500,2200,1850,Périphérique / Économique,,
+Mohamedia,Ben Arous,Fouchana / Mohamedia / Mornag,1500,2200,1850,Périphérique / Économique,,
+Mornag,Ben Arous,Fouchana / Mohamedia / Mornag,1500,2200,1850,Périphérique / Économique,,
+La Manouba Ville,La Manouba,La Manouba Ville / Denden,2200,2800,2500,Accessible / Universitaire,36.8080,10.0972
+Denden,La Manouba,La Manouba Ville / Denden,2200,2800,2500,Accessible / Universitaire,,
+Oued Ellil,La Manouba,Oued Ellil / Douar Hicher,1500,2100,1800,Périphérique / Économique,,
+Douar Hicher,La Manouba,Oued Ellil / Douar Hicher,1500,2100,1800,Périphérique / Économique,,
+Tebourba,La Manouba,Tebourba / Djedeida / Mornaguia,1300,1900,1600,Périphérique / Rural-urbain,,
+Djedeida,La Manouba,Tebourba / Djedeida / Mornaguia,1300,1900,1600,Périphérique / Rural-urbain,,
+Mornaguia,La Manouba,Tebourba / Djedeida / Mornaguia,1300,1900,1600,Périphérique / Rural-urbain,,
