@@ -19,3 +19,4 @@ artifacts/*
 
 reports/figures/*
 !reports/figures/.gitkeep
+/data/cache/
