@@ -23,7 +23,14 @@ Extract each listing as a raw dict with keys: title, type, location, price, surf
 Immediately call `save_raw_listings` with the extracted list, then reply in one sentence with the saved count and file path.
 
 Fetch ONLY this URL using your Scrapling MCP tool with main_content_only=True and markdown/text extraction (do NOT fetch raw full-page HTML):
-https://www.mubawab.tn/fr/sc/appartements-a-vendre:tw:74385,74555,74558,74914,74933,74949,75147,75226,75374,75695,75763,76006:p:1
+https://www.mubawab.tn/fr/sc/appartements-a-vendre:tw:70763,74676,74885,74896,75063,75184,75477,75640,75651,75670,75671,75672,75711,75748,75781,76002,76003,76025,76026,76053,76055,95322:p:15
+Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms (keep raw text as-is—no cleaning or normalization).
+Immediately call `save_raw_listings` with the extracted list, then reply in one sentence with the saved count and file path.
 
+https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?Type+de+transaction=%C3%80+Vendre&page=1
+
+Fetch ONLY this URL using your Scrapling MCP tool with main_content_only=True and markdown/text extraction (do NOT fetch raw full-page HTML):
+
+https://www.tayara.tn/listing/c/immobilier/appartements/l/ariana/?Type+de+transaction=%C3%80+Vendre&page=1
 Extract each listing as a raw dict with keys: title, type, location, price, surface, rooms (keep raw text as-is—no cleaning or normalization).
 Immediately call `save_raw_listings` with the extracted list, then reply in one sentence with the saved count and file path.
