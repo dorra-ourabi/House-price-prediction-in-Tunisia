@@ -1,187 +1,241 @@
-"""Create a 500 m OpenStreetMap feature dataset for Tunis Governorate.
+import importlib.util
+from pathlib import Path
 
-Install dependencies with: pip install osmnx geopandas pandas
-OpenStreetMap data is © OpenStreetMap contributors and available under ODbL.
-"""
+import pytest
+
+pytest.importorskip("geopandas")
+pytest.importorskip("osmnx")
+
 import geopandas as gpd
-import osmnx as ox
 import pandas as pd
-from osmnx._errors import InsufficientResponseError
-from shapely.geometry import box
+from shapely.geometry import Point, box
 
 
-BOUNDARY_QUERY = "Gouvernorat de Tunis, Tunisia"
-RADIUS = 800  # metres around each named place
-BEACH_SEARCH = 5000  # metres; distances are capped at this value
-UTM = 32632  # metric CRS covering Tunis
-OUTPUT_FILE = "dataset_tunis_quartiers.csv"
-
-PLACES = [
-    "Medina", "Bab El Bhar", "Bab Souika", "Sidi El Bechir",
-    "El Menzah", "Cité El Khadra", "El Omrane", "El Omrane Supérieur",
-    "Ettahrir", "Ezzouhour", "Le Bardo", "Sijoumi",
-    "El Ouardia", "Djebel Jelloud", "Hraïria", "Sidi Hassine",
-    "La Goulette", "Le Kram", "Carthage", "Sidi Bou Said", "La Marsa",
-    "Les Berges du Lac", "Lac 1", "Lac 2", "El Manar", "Montplaisir",
-    "Mutuelleville", "Notre Dame", "Lafayette", "Belvédère", "Cité Jardins",
-    "Le Passage", "Bab Saadoun", "Bab Jedid", "Halfaouine", "El Hafsia",
-    "Ras Tabia", "Montfleury", "Khaznadar", "Ksar Said", "Gammarth",
-    "Sidi Daoud", "Jardins de Carthage", "Cité Olympique", "Ibn Sina",
-    "Cité Ibn Khaldoun", "Menzah 1", "Menzah 5", "Menzah 6", "Menzah 9",
-]
-
-TAGS = {
-    "amenity": [
-        "clinic", "doctors", "hospital", "bank", "restaurant", "cafe",
-        "school", "kindergarten", "university", "embassy",
-    ],
-    "leisure": ["fitness_centre", "sports_centre", "swimming_pool"],
-    "office": True,
-    "building": [
-        "apartments", "residential", "house", "detached", "villa",
-        "commercial", "retail",
-    ],
-    "shop": ["jewelry", "boutique", "watches", "perfumery", "fashion_accessories"],
-}
-
-def column(data, name):
-    """Return an OSM tag column, or an empty aligned series if it is absent."""
-    if name in data:
-        return data[name]
-    return pd.Series(index=data.index, dtype="object")
+MODULE_PATH = Path(__file__).resolve().parents[1] / "data" / "dataset.py"
+SPEC = importlib.util.spec_from_file_location("dataset", MODULE_PATH)
+dataset = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(dataset)
 
 
-def geocode_places(boundary):
-    """Geocode known places, keeping only results inside the governorate."""
-    places = []
-    for name in PLACES:
-        coordinates = ox.geocode(f"{name}, Tunis, Tunisia")
-        if coordinates is None:
-            print(f"Lieu ignoré : « {name} » n'a pas été trouvé par le géocodeur OSM.")
-            continue
-        point = gpd.GeoSeries.from_xy(
-            [coordinates[1]], [coordinates[0]], crs="EPSG:4326"
-        ).to_crs(epsg=UTM).iloc[0]
-        if not boundary.covers(point):
-            print(f"Lieu ignoré : « {name} » a été géocodé hors du gouvernorat de Tunis.")
-            continue
-        places.append({"nom_du_lieu": name, "geometry": point})
-    if not places:
-        raise RuntimeError("Aucun lieu connu n'a été géocodé dans le gouvernorat de Tunis.")
-    return gpd.GeoDataFrame(places, geometry="geometry", crs=f"EPSG:{UTM}")
-
-
-def count_features(features):
-    """Count the selected OSM features in one place's search radius."""
-    amenity = column(features, "amenity")
-    leisure = column(features, "leisure")
-    building = column(features, "building")
-    shop = column(features, "shop")
-    office = column(features, "office")
-    operator_type = column(features, "operator:type")
-    names = column(features, "name").fillna("").astype(str)
-    private = (operator_type == "private") | names.str.contains(
-        "priv|خاص", case=False, regex=True
+def boundary_frame(names=None):
+    names = dataset.PLACES if names is None else names
+    return gpd.GeoDataFrame(
+        {"name": names},
+        geometry=[
+            box(index * 20, 0, index * 20 + 10, 10)
+            for index in range(len(names))
+        ],
+        crs=f"EPSG:{dataset.UTM}",
     )
-    school = amenity.isin(["school", "kindergarten"])
 
-    return {
-        "nb_cliniques": int(amenity.isin(["clinic", "doctors", "hospital"]).sum()),
-        "nb_banques": int(amenity.eq("bank").sum()),
-        "nb_restaurants": int(amenity.eq("restaurant").sum()),
-        "nb_cafes": int(amenity.eq("cafe").sum()),
-        "nb_salles_sport": int(leisure.isin(["fitness_centre", "sports_centre"]).sum()),
-        "nb_ecoles_privees": int((school & private).sum()),
-        "nb_entreprises": int(office.notna().sum()),
-        "nb_piscines": int(leisure.eq("swimming_pool").sum()),
-        "nb_batiments_residentiels": int(
-            building.isin(["apartments", "residential", "house", "detached", "villa"]).sum()
+
+def test_load_boundaries_returns_only_available_polygon_names(tmp_path):
+    path = tmp_path / "boundaries.geojson"
+    boundary_frame(dataset.PLACES[:-1]).to_file(path, driver="GeoJSON")
+
+    result, overlaps = dataset.load_boundaries(path)
+
+    assert len(result) == len(dataset.PLACES) - 1
+    assert dataset.PLACES[-1] not in result["zone"].tolist()
+    assert overlaps == []
+
+
+def test_load_boundaries_normalizes_names_and_returns_all_50(tmp_path):
+    frame = boundary_frame()
+    frame["name"] = frame["name"].map(lambda name: name.upper())
+    path = tmp_path / "boundaries.geojson"
+    frame.to_file(path, driver="GeoJSON")
+
+    result, overlaps = dataset.load_boundaries(path)
+
+    assert result["zone"].tolist() == dataset.PLACES
+    assert len(result) == 50
+    assert result.geometry.geom_type.isin(["Polygon", "MultiPolygon"]).all()
+    assert overlaps == []
+
+
+def test_assign_features_uses_polygon_and_never_duplicates_objects():
+    boundaries = gpd.GeoDataFrame(
+        {"zone": ["Alpha", "Beta"]},
+        geometry=[box(0, 0, 10, 10), box(20, 0, 30, 10)],
+        crs=f"EPSG:{dataset.UTM}",
+    )
+    features = gpd.GeoDataFrame(
+        {"amenity": ["cafe", "bank"]},
+        index=pd.MultiIndex.from_tuples(
+            [("node", 1), ("node", 2)], names=["element", "id"]
         ),
-        "nb_villas": int(building.isin(["detached", "house", "villa"]).sum()),
-        "nb_ambassades": int((amenity.eq("embassy") | office.eq("diplomatic")).sum()),
-        "nb_boutiques_luxe": int(
-            shop.isin(["jewelry", "boutique", "watches", "perfumery", "fashion_accessories"]).sum()
-        ),
+        geometry=[Point(5, 5), Point(25, 5)],
+        crs=f"EPSG:{dataset.UTM}",
+    )
+    features["osm_id"] = features.index.map(
+        lambda parts: "/".join(str(part) for part in parts)
+    )
+
+    result = dataset.assign_features(features, boundaries)
+
+    assert result[["osm_id", "zone"]].values.tolist() == [
+        ["node/1", "Alpha"],
+        ["node/2", "Beta"],
+    ]
+    assert result["osm_id"].is_unique
+
+
+def test_boundary_validation_skips_both_overlapping_neighborhoods(tmp_path, monkeypatch):
+    frame = boundary_frame(["Alpha", "Beta"])
+    frame.loc[1, "geometry"] = box(5, 0, 15, 10)
+    path = tmp_path / "boundaries.geojson"
+    frame.to_file(path, driver="GeoJSON")
+    monkeypatch.setattr(dataset, "PLACES", ["Alpha", "Beta"])
+
+    result, overlaps = dataset.load_boundaries(path)
+
+    assert result.empty
+    assert overlaps == [("Alpha", "Beta")]
+
+
+def test_validate_boundaries_preserves_zone_metadata():
+    frame = gpd.GeoDataFrame(
+        {
+            "zone": ["Alpha"],
+            "zone_type": ["admin_level_6"],
+            "admin_level": ["6"],
+            "source_osm_id": ["relation/123"],
+        },
+        geometry=[box(0, 0, 10, 10)],
+        crs=f"EPSG:{dataset.UTM}",
+    )
+
+    result, overlaps = dataset.validate_boundaries(frame)
+
+    assert result.loc[0, "zone_type"] == "admin_level_6"
+    assert result.loc[0, "admin_level"] == "6"
+    assert result.loc[0, "source_osm_id"] == "relation/123"
+    assert overlaps == []
+
+
+def test_fetch_osm_boundaries_matches_polygon_names_and_skips_points(monkeypatch):
+    monkeypatch.setattr(dataset, "PLACES", ["Alpha", "Beta", "Gamma"])
+    candidates = gpd.GeoDataFrame(
+        {
+            "name": ["Alpha", "Beta", "Unknown"],
+            "place": ["neighbourhood", "suburb", "locality"],
+        },
+        geometry=[
+            box(0, 0, 10, 10),
+            Point(20, 5),
+            box(40, 0, 50, 10),
+        ],
+        crs=f"EPSG:{dataset.UTM}",
+    )
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(
+            dataset.ox,
+            "geocode_to_gdf",
+            lambda queries: gpd.GeoDataFrame(
+                geometry=[box(-1, -1, 60, 40)], crs="EPSG:4326"
+            ),
+        )
+        patch.setattr(dataset.ox, "features_from_polygon", lambda polygon, tags: candidates)
+        result, overlaps = dataset.fetch_osm_boundaries()
+
+    assert result["zone"].tolist() == ["Alpha"]
+    assert overlaps == []
+    assert len(dataset.BOUNDARY_QUERIES) == 4
+
+
+def test_fetch_osm_boundaries_includes_unlisted_named_osm_neighborhoods(monkeypatch):
+    monkeypatch.setattr(dataset, "PLACES", ["Alpha"])
+    candidates = gpd.GeoDataFrame(
+        {
+            "name": ["Alpha", "Cité du Parc"],
+            "place": ["neighbourhood", "neighbourhood"],
+        },
+        geometry=[box(0, 0, 10, 10), box(20, 0, 30, 10)],
+        crs=f"EPSG:{dataset.UTM}",
+    )
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(
+            dataset.ox,
+            "geocode_to_gdf",
+            lambda queries: gpd.GeoDataFrame(
+                geometry=[box(-1, -1, 60, 40)], crs="EPSG:4326"
+            ),
+        )
+        patch.setattr(dataset.ox, "features_from_polygon", lambda polygon, tags: candidates)
+        result, overlaps = dataset.fetch_osm_boundaries()
+
+    assert result["zone"].tolist() == ["Alpha", "Cité du Parc"]
+    assert overlaps == []
+    assert dataset.BOUNDARY_TAGS == {
+        "place": ["neighbourhood", "suburb", "quarter"],
+        "boundary": "administrative",
     }
 
 
-def main():
-    print(f"Récupération de la limite OSM : {BOUNDARY_QUERY}")
-    boundary_gdf = ox.geocode_to_gdf(BOUNDARY_QUERY)
-    if boundary_gdf.empty:
-        raise RuntimeError(f"Aucune limite géographique trouvée pour « {BOUNDARY_QUERY} ».")
-
-    boundary_gdf = boundary_gdf.to_crs(epsg=UTM)
-    boundary = boundary_gdf.geometry.union_all()
-    print(f"Géocodage de {len(PLACES)} lieux connus...")
-    places = geocode_places(boundary)
-    print(f"{len(places)} lieux retenus.")
-
-    min_x, min_y, max_x, max_y = boundary.bounds
-    beach_search_polygon = (
-        gpd.GeoSeries(
-            [
-                box(
-                    min_x - BEACH_SEARCH,
-                    min_y - BEACH_SEARCH,
-                    max_x + BEACH_SEARCH,
-                    max_y + BEACH_SEARCH,
-                )
-            ],
-            crs=f"EPSG:{UTM}",
-        )
-        .to_crs(epsg=4326)
-        .iloc[0]
+def test_fetch_osm_boundaries_includes_admin_level_six_polygons(monkeypatch):
+    monkeypatch.setattr(dataset, "PLACES", ["Alpha"])
+    candidates = gpd.GeoDataFrame(
+        {
+            "name": ["Alpha", "Municipality Beta"],
+            "place": ["neighbourhood", None],
+            "admin_level": [None, "6"],
+        },
+        index=pd.MultiIndex.from_tuples(
+            [("relation", 1), ("relation", 2)], names=["element", "id"]
+        ),
+        geometry=[box(0, 0, 10, 10), box(20, 0, 30, 10)],
+        crs=f"EPSG:{dataset.UTM}",
     )
-    print("Récupération des plages cartographiées...")
-    try:
-        beaches = ox.features_from_polygon(beach_search_polygon, tags={"natural": "beach"})
-    except InsufficientResponseError:
-        print("Aucune plage cartographiée dans la zone de recherche.")
-        beach_geometries = None
-    else:
-        beaches = beaches.to_crs(epsg=UTM)
-        beach_geometries = beaches.geometry
-
-    rows = []
-    for index, place in enumerate(places.itertuples(), start=1):
-        point = place.geometry
-        point_wgs84 = (
-            gpd.GeoSeries([point], crs=f"EPSG:{UTM}")
-            .to_crs(epsg=4326)
-            .iloc[0]
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(
+            dataset.ox,
+            "geocode_to_gdf",
+            lambda queries: gpd.GeoDataFrame(
+                geometry=[box(-1, -1, 60, 40)], crs="EPSG:4326"
+            ),
         )
-        print(f"Récupération des objets OSM pour {place.nom_du_lieu} ({index}/{len(places)})...")
-        try:
-            features = ox.features_from_point(
-                (point_wgs84.y, point_wgs84.x),
-                tags=TAGS,
-                dist=RADIUS,
-            )
-        except InsufficientResponseError:
-            print(f"Aucun objet correspondant aux tags OSM pour {place.nom_du_lieu} ; compteurs à zéro.")
-            counts = count_features(pd.DataFrame())
-        else:
-            counts = count_features(features)
-        row = {
-            "zone": place.nom_du_lieu,
-            "latitude": point_wgs84.y,
-            "longitude": point_wgs84.x,
+        patch.setattr(dataset.ox, "features_from_polygon", lambda polygon, tags: candidates)
+        result, overlaps = dataset.fetch_osm_boundaries()
+
+    extra = result.loc[result["zone"].eq("Municipality Beta")].iloc[0]
+    assert extra["zone_type"] == "admin_level_6"
+    assert extra["admin_level"] == "6"
+    assert extra["source_osm_id"] == "relation/2"
+    assert overlaps == []
+
+
+def test_official_counts_comparison_reports_differences_and_missing_values(tmp_path):
+    official_path = tmp_path / "official.csv"
+    pd.DataFrame(
+        {"name": [dataset.PLACES[0]], "nb_cafes": [3]}
+    ).to_csv(official_path, index=False)
+    aggregated = pd.DataFrame(
+        {
+            "zone": dataset.PLACES,
+            **{metric: [0] * len(dataset.PLACES) for metric in dataset.COUNT_COLUMNS},
         }
-        row.update(counts)
-        row["km_plage"] = (
-            round(float(beach_geometries.distance(point).min()) / 1000, 2)
-            if beach_geometries is not None
-            else BEACH_SEARCH / 1000
-        )
-        rows.append(row)
+    )
+    aggregated.loc[0, "nb_cafes"] = 7
 
-    dataset = pd.DataFrame(rows)
-    dataset.to_csv(OUTPUT_FILE, index=False, encoding="utf-8-sig")
-    print(f"{len(dataset)} lieux enregistrés dans {OUTPUT_FILE}.")
-    if beach_geometries is None:
-        print("Aucune plage OSM trouvée dans la zone de recherche ; km_plage est plafonné à 5 km.")
+    comparison = dataset.compare_official_counts(aggregated, official_path)
+
+    assert comparison.loc[0, "nb_cafes_difference"] == 4
+    assert not comparison.loc[0, "official_data_missing"]
+    assert comparison.loc[1, "official_data_missing"]
 
 
-if __name__ == "__main__":
-    main()
+def test_official_counts_comparison_rejects_non_numeric_values(tmp_path):
+    official_path = tmp_path / "official.csv"
+    pd.DataFrame(
+        {"name": [dataset.PLACES[0]], "nb_cafes": ["unknown"]}
+    ).to_csv(official_path, index=False)
+    aggregated = pd.DataFrame(
+        {
+            "zone": dataset.PLACES,
+            **{metric: [0] * len(dataset.PLACES) for metric in dataset.COUNT_COLUMNS},
+        }
+    )
+
+    with pytest.raises(ValueError, match="non numériques"):
+        dataset.compare_official_counts(aggregated, official_path)
