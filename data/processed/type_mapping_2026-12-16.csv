@@ -1,0 +1,56 @@
+type_raw,type_clean,n
+Appartement,apartment,642
+Appartements,apartment,513
+,,142
+Villa,villa,45
+Duplex,duplex,26
+Terrain,land,25
+S3,apartment,13
+4 Pièces,apartment,11
+2 Pièces,apartment,10
+Penthouse,penthouse,9
+Maison,house,8
+S+3,apartment,8
+S2,apartment,7
+Immeuble,building,6
+Terrains,land,6
+Appartement S3,apartment,6
+Appartement S2,apartment,6
+3 Pièces,apartment,6
+Local commercial,commercial,5
+Triplex,triplex,5
+S1,apartment,4
+S+2,apartment,4
+Studio,studio,4
+Fond de commerce,commercial,3
+1 Pièce,apartment,3
+Duplex S3,duplex,3
+Triplex S+4,triplex,2
+Triplex S4,triplex,2
+Villa S5,villa,2
+s2,apartment,2
+Penthouse s+3,penthouse,2
+Appartement S+3,apartment,2
+Duplex S+3,duplex,2
+5 Pièces,apartment,2
+Appart S2,apartment,2
+Maisonnette,house,2
+Locaux commerciaux,commercial,2
+S+1,apartment,2
+Immobilier neuf,other,2
+Fonds de commerce,commercial,1
+Duplex s3,duplex,1
+Duplex s1,duplex,1
+Duplex S1,duplex,1
+Appartement S1,apartment,1
+Appartement S3 HST,apartment,1
+Appartement de luxe,apartment,1
+Commerce,commercial,1
+Rez de chaussée de Villa,villa,1
+Résidence,other,1
+Local/Plateau,commercial,1
+Loft,other,1
+Studio S0,studio,1
+S3 avec Jardin Privatif,apartment,1
+S3 Neuf (Appartement),apartment,1
+Villa (RDC),villa,1
