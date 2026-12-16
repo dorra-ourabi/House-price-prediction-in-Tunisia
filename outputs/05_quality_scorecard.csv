@@ -1,0 +1,13 @@
+,baseline (brut),final observé,final observé + imputé (flagué),objectif du guide
+lignes,1562.0,1045.0,1045.0,
+prix utilisable %,80.4,82.3,82.3,
+surface utilisable %,66.7,62.7,100.0,> 95 (avec imputés)
+chambres utilisables %,75.0,92.8,100.0,> 95 (avec imputés)
+type renseigné %,90.9,100.0,100.0,> 95
+quartier renseigné %,54.9,61.7,61.7,
+libellés de type distincts,54.0,7.0,7.0,≤ 11
+libellés de localisation distincts,123.0,64.0,64.0,
+doublons exacts,137.0,0.0,0.0,= 0
+nulls déguisés,1170.0,0.0,0.0,= 0
+prix hors 30k-5M DT,75.0,0.0,0.0,
+localisation ≥ gouvernorat %,97.8,100.0,100.0,> 95

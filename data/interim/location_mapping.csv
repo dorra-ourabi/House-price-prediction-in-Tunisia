@@ -1,0 +1,124 @@
+location_raw,n,governorate,delegation,neighborhood,in_grand_tunis,needs_review,level
+"Cité el Ghazela, Raoued",200,Ariana,Raoued,Cité el Ghazela,True,True,neighborhood
+Tunis,161,Tunis,,,True,False,governorate
+Ben Arous,141,Ben Arous,,,True,False,governorate
+"Les Jardins de Carthage, La Marsa",141,Tunis,La Marsa,Les Jardins de Carthage,True,False,neighborhood
+Ariana,123,Ariana,,,True,False,governorate
+"Ain Zaghouan Nord, La Marsa",69,Tunis,La Marsa,Ain Zaghouan Nord,True,False,neighborhood
+"Ariana Essoghra, Raoued",63,Ariana,Raoued,Ariana Essoghra,True,True,neighborhood
+"Bou Mhel Bassatine, Bou Mhel Bassatine",42,Ben Arous,Bou Mhel Bassatine,,True,False,delegation
+"La Marsa Ville, La Marsa",39,Tunis,La Marsa,La Marsa Ville,True,False,neighborhood
+Bou Mhel Bassatine,37,Ben Arous,Bou Mhel Bassatine,,True,False,delegation
+"Radès, Rades",36,Ben Arous,Rades,,True,False,delegation
+Unknown,33,,,,,False,missing
+"Raoued Centre, Raoued",32,Ariana,Raoued,Raoued Centre,True,True,neighborhood
+La Manouba,26,Manouba,,,True,False,governorate
+"El Mourouj 6, El Mourouj",25,Ben Arous,El Mourouj,El Mourouj 6,True,False,neighborhood
+"El Mourouj 1, El Mourouj",20,Ben Arous,El Mourouj,El Mourouj 1,True,False,neighborhood
+"Gammarth Village, La Marsa",17,Tunis,La Marsa,Gammarth Village,True,False,neighborhood
+"Bhar Lazreg, La Marsa",16,Tunis,La Marsa,Bhar Lazreg,True,False,neighborhood
+La Manouba - Manouba,15,Manouba,La Manouba,,True,False,delegation
+"El Mourouj 5, El Mourouj",15,Ben Arous,El Mourouj,El Mourouj 5,True,False,neighborhood
+"Ben Arous, Medina Jedida",15,Ben Arous,Medina Jedida,,True,False,delegation
+"Gammarth Supérieur, La Marsa",15,Tunis,La Marsa,Gammarth Supérieur,True,False,neighborhood
+"Tunis, 8 days ago",14,Tunis,,,True,False,governorate
+"Ezzahra Ville, Ezzahra",14,Ben Arous,Ezzahra,Ezzahra Ville,True,False,neighborhood
+"Raoued Plage, Raoued",13,Ariana,Raoued,Raoued Plage,True,True,neighborhood
+"Rades Plage, Rades",11,Ben Arous,Rades,Rades Plage,True,False,neighborhood
+"Jaafar, Raoued",11,Ariana,Raoued,Jaafar,True,True,neighborhood
+La Marsa,11,Tunis,La Marsa,,True,False,delegation
+"Borj Touil, Raoued",8,Ariana,Raoued,Borj Touil,True,True,neighborhood
+"Ain Zaghouan Sud, La Marsa",8,Tunis,La Marsa,Ain Zaghouan Sud,True,False,neighborhood
+"Lac 0, Tunis",8,Tunis,,Lac 0,True,True,neighborhood
+"Sidi Daoued, La Marsa",6,Tunis,La Marsa,Sidi Daoued,True,False,neighborhood
+"Tunis, 9 days ago",6,Tunis,,,True,False,governorate
+Chatt-Meriem,6,Sousse,,Chatt-Meriem,False,True,neighborhood
+Aouina - Aouina 2,5,Ariana,La Soukra,Aouina 2,True,True,neighborhood
+"Rades Meliane, Rades",5,Ben Arous,Rades,Rades Meliane,True,False,neighborhood
+"Tunis, 10 days ago",5,Tunis,,,True,False,governorate
+"Tunis, 7 days ago",5,Tunis,,,True,False,governorate
+Tantana,5,Monastir,,Tantana,False,True,neighborhood
+Hammam-Sousse,5,Sousse,Hammam Sousse,Hammam-Sousse,False,False,neighborhood
+"Chouchet Rades, Rades",5,Ben Arous,Rades,Chouchet Rades,True,False,neighborhood
+Sousse,4,Sousse,,Sousse,False,True,neighborhood
+Sousse-Khezama,4,Sousse,,Sousse-Khezama,False,True,neighborhood
+"Ben Arous, Ezzahra",4,Ben Arous,Ezzahra,,True,False,delegation
+Ezzahra,4,Ben Arous,Ezzahra,,True,False,delegation
+El Mourouj - El Mourouj 6,4,Ben Arous,El Mourouj,El Mourouj 6,True,False,neighborhood
+Ennasr - Ennasr 2,4,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+Lafayette Centre Ville - Lafayette,3,Tunis,,Lafayette,True,True,neighborhood
+"El Brarja, Raoued",3,Ariana,Raoued,El Brarja,True,True,neighborhood
+"Village Mediterranee, Rades",3,Ben Arous,Rades,Village Mediterranee,True,False,neighborhood
+Monastir,3,Monastir,,Monastir,False,True,neighborhood
+"Ain Zaghouan, Tunisia",3,Tunis,La Marsa,,True,False,delegation
+"Cité El Khalil, La Marsa",3,Tunis,La Marsa,Cité El Khalil,True,False,neighborhood
+"Ben Arous, Mornag",3,Ben Arous,Mornag,,True,False,delegation
+"El Mourouj 4, El Mourouj",2,Ben Arous,El Mourouj,El Mourouj 4,True,False,neighborhood
+El Kantaoui,2,Sousse,,El Kantaoui,False,True,neighborhood
+Akouda,2,Sousse,,Akouda,False,True,neighborhood
+Ariana - Riadh Landalous,2,Ariana,Ariana Ville,Riadh Landalous,True,True,neighborhood
+Ariana - Ariana Ville,2,Ariana,Ariana Ville,,True,True,delegation
+"Technopole El Ghazela, Raoued",2,Ariana,Raoued,Technopole El Ghazela,True,True,neighborhood
+La Soukra - Chotrana,2,Ariana,La Soukra,Chotrana,True,True,neighborhood
+Hergla,2,Sousse,,Hergla,False,True,neighborhood
+Messadine,2,Sousse,,Messadine,False,True,neighborhood
+Tūnis,2,Tunis,,,True,False,governorate
+"El Hessiene, Raoued",2,Ariana,Raoued,El Hessiene,True,True,neighborhood
+Hammamet,2,Nabeul,Hammamet,,False,False,delegation
+Houmt Souk,2,Medenine,Djerba Houmt Souk,Houmt Souk,False,False,neighborhood
+"Cité Erriadh, La Marsa",2,Tunis,La Marsa,Cité Erriadh,True,False,neighborhood
+"Cité Les Pins, La Marsa",2,Tunis,La Marsa,Cité Les Pins,True,False,neighborhood
+El Menzah - Menzah 9,2,Tunis,El Menzah,Menzah 9,True,True,neighborhood
+Bou Mhel El-Bassatine - Boumhal El Basatine,1,Ben Arous,Bou Mhel Bassatine,Boumhal El Basatine,True,False,neighborhood
+"Borj Cédria, Avenue de la solidarité",1,Ben Arous,Hammam Chott,Borj Cédria,True,True,neighborhood
+Djedeida,1,Manouba,Djedeida,,True,False,delegation
+"Cité Borj El kouki, La Marsa",1,Tunis,La Marsa,Cité Borj El kouki,True,False,neighborhood
+Cite-Sidi-Abdelhamid,1,Sousse,,Cite-Sidi-Abdelhamid,False,True,neighborhood
+"Ben Arous, El Mourouj",1,Ben Arous,El Mourouj,,True,False,delegation
+"Ben Arous, Boumhel",1,Ben Arous,Bou Mhel Bassatine,Boumhel,True,False,neighborhood
+"Ben Arous, Borj cedria",1,Ben Arous,Hammam Chott,Borj cedria,True,True,neighborhood
+Aouina,1,Ariana,La Soukra,Aouina,True,True,neighborhood
+Ariana - Hedi Nouira Ariana,1,Ariana,Ariana Ville,Hedi Nouira Ariana,True,True,neighborhood
+Ariana - Cité El Ghazala,1,Ariana,Raoued,Cité El Ghazala,True,True,neighborhood
+"Ain Zaghouan, نهج المدرسة - Ain Zaghouane",1,Tunis,La Marsa,Ain Zaghouane,True,False,neighborhood
+"Ariana, Cité sahafa - Cité Essahafa",1,Ariana,Ariana Ville,Cité Essahafa,True,True,neighborhood
+"Ben Arous, El Mourouj 6",1,Ben Arous,El Mourouj,El Mourouj 6,True,False,neighborhood
+"Ben Arous, Autres villes",1,Ben Arous,,,True,True,governorate
+"Borj Cédria, Rue carrefour",1,Ben Arous,Hammam Chott,Borj Cédria,True,True,neighborhood
+"Borj Cédria, Résidence la baie 3",1,Ben Arous,Hammam Chott,Borj Cédria,True,True,neighborhood
+"Borj Cédria, Rue .",1,Ben Arous,Hammam Chott,Borj Cédria,True,True,neighborhood
+"Ben Arous, El Mourouj 5",1,Ben Arous,El Mourouj,El Mourouj 5,True,False,neighborhood
+"Ben Arous, El Mourouj 1",1,Ben Arous,El Mourouj,El Mourouj 1,True,False,neighborhood
+"Ben Arous, Hammam Chott",1,Ben Arous,Hammam Chott,,True,False,delegation
+Ennasr II,1,Ariana,Ariana Ville,Ennasr II,True,True,neighborhood
+El Mourouj 4,1,Ben Arous,El Mourouj,El Mourouj 4,True,False,neighborhood
+El Menzah - Menzah 7,1,Tunis,El Menzah,Menzah 7,True,True,neighborhood
+El Mourouj - El Mourouj 5,1,Ben Arous,El Mourouj,El Mourouj 5,True,False,neighborhood
+Denden,1,Manouba,Denden,,True,False,delegation
+"La Soukra, Rue du parc - Soukra",1,Ariana,La Soukra,,True,True,delegation
+"Ennasr, Ave Ariana Les Roses - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"Ennasr, Av. de Hédi Nouira - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"Ennasr, Rue d'Ukraine",1,Ariana,Ariana Ville,Ennasr,True,True,neighborhood
+"Ennasr, Rue Medinat El Mawsil",1,Ariana,Ariana Ville,Ennasr,True,True,neighborhood
+"Ennasr, Avenue de L’Ère Nouvelle - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"Ennasr, Avenue de Hédi Nouira - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"Ennasr, Avenue Ariana les roses - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"Ennasr, Rue kaboul - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"Gammarth, Gammarth village - Gammarth Village",1,Tunis,La Marsa,Gammarth Village,True,False,neighborhood
+"Hammam Chott, En Face kiosque Total Hammem Chat",1,Ben Arous,Hammam Chott,,True,False,delegation
+"Ennasr, Av. Hédi Nouira - Ennasr 2",1,Ariana,Ariana Ville,Ennasr 2,True,True,neighborhood
+"La Soukra, Av. Fattouma Bourguiba - Soukra",1,Ariana,La Soukra,,True,True,delegation
+La Marsa - Sidi Daoued,1,Tunis,La Marsa,Sidi Daoued,True,False,neighborhood
+"La Marsa, Rue de genre",1,Tunis,La Marsa,,True,False,delegation
+"Jardins de Carthage, Résidence L'apogée Bloc A - Les Jardins De Carthage",1,Tunis,La Marsa,Les Jardins De Carthage,True,False,neighborhood
+"Jardins de Carthage, Ain zaghouen sud - Les Jardins De Carthage",1,Tunis,La Marsa,Les Jardins De Carthage,True,False,neighborhood
+"Medina Jedida, Medina Jadida - Madina Jadida",1,Ben Arous,Medina Jedida,Madina Jadida,True,False,neighborhood
+Megeve,1,Unknown,,Megeve,False,True,neighborhood
+"Radés, Appartement Rades - Cité Olympique",1,Ben Arous,Rades,Cité Olympique,True,False,neighborhood
+Oued Ellil,1,Manouba,Oued Ellil,,True,False,delegation
+Le Bardo - Bardo,1,Tunis,Le Bardo,Bardo,True,False,neighborhood
+Lafayette Centre Ville - Centre-Ville,1,Tunis,,Centre-Ville,True,True,neighborhood
+Les Berges-Du-Lac,1,Tunis,,Les Berges-Du-Lac,True,True,neighborhood
+Mahdia,1,Mahdia,,Mahdia,False,False,neighborhood
+Raoued Plage,1,Ariana,Raoued,Raoued Plage,True,True,neighborhood
+Sahloul,1,Sousse,,Sahloul,False,True,neighborhood

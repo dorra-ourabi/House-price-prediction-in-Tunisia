@@ -1,0 +1,36 @@
+colonne,type,unité,signification,valeurs autorisées
+row_id,int,,identifiant technique = numéro de ligne dans le fichier brut,0-1561
+source_layout,str,,jeu de clés du JSON (≈ scraper / site d'origine),L1-L6
+url,str,,URL de l'annonce si disponible,
+title,str,,"titre original, jamais modifié",
+price_raw,str,,prix tel que scrapé,
+price_status,str,,statut du prix,given / on request / missing
+price_clean,float,DT,prix de vente corrigé ; JAMAIS imputé,30 000-5 000 000
+price_method,str,,comment price_clean a été obtenu,"observed, x1000_thousands, div1000_millimes, set_missing_*"
+price_corrected,bool,,True si le prix a été corrigé (unité),
+surface_raw,str,,surface telle que scrapée,
+surface_clean,float,m²,surface observée ou récupérée du titre (sans estimation),≥ 15
+surface_final,float,m²,surface_clean complétée par imputation (voir surface_imputed),
+surface_method,str,,"observed, title, title_corrected, median_<groupe>, set_missing_*",
+surface_imputed,bool,,True si surface_final est une estimation statistique,
+rooms_raw,str,,champ pièces/chambres brut,
+bedrooms_final,float,chambres,nombre de chambres (S+N → N),0-10
+bedrooms_method,str,,"observed, derived_from_rooms, title, title_over_derived, title_corrected, mode_<groupe>",
+bedrooms_imputed,bool,,True si estimé statistiquement,
+total_rooms,float,pièces,pièces totales (S+N → N+1),
+bathrooms,float,,salles de bain si annoncées,
+multi_unit,bool,,annonce promoteur à plusieurs tailles (S+2/S+3) ; la plus petite est stockée,
+rooms_incoherent,bool,,nombre de chambres incohérent non corrigeable,
+type_raw,str,,type tel que scrapé,
+type_final,str,,type harmonisé,"apartment, duplex, house, penthouse, studio, triplex, unknown, villa"
+type_method,str,,"observed, title, title_refined, rule_SN_default",
+location_raw,str,,localisation brute,
+governorate,str,,gouvernorat,"Tunis, Ariana, Ben Arous, Manouba"
+delegation,str,,délégation (si connue),
+neighborhood,str,,quartier (si connu),
+location_level,str,,niveau le plus fin connu,neighborhood / delegation / governorate
+location_method,str,,observed ou title,
+price_m2,float,DT/m²,prix / surface OBSERVÉE (statistique officielle),
+price_m2_with_imputed,float,DT/m²,prix / surface_final (analyse de sensibilité),
+is_outlier,bool,,"prix au m² hors norme dans son groupe (|z robuste| > 3,5)",
+n_duplicates_collapsed,int,,nb d'annonces identiques fusionnées dans cette ligne,
